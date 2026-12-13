@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.MyPlanner" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FEF7FF</item>
+    </style>
+</resources>
