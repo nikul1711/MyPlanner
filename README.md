@@ -10,9 +10,15 @@ Built with Kotlin, Jetpack Compose (Material 3) and Room. No account and no netw
 |:--:|:--:|:--:|
 | ![Today](docs/screenshots/today.png) | ![Calendar](docs/screenshots/calendar.png) | ![Notebook](docs/screenshots/notebook.png) |
 
-| Note editor | Add to schedule | Settings |
+| Reminders | Note editor | Add to schedule |
 |:--:|:--:|:--:|
-| ![Editor](docs/screenshots/editor.png) | ![Schedule dialog](docs/screenshots/schedule-dialog.png) | ![Settings](docs/screenshots/settings.png) |
+| ![Reminders](docs/screenshots/today-reminders.png) | ![Editor](docs/screenshots/editor.png) | ![Schedule dialog](docs/screenshots/schedule-dialog.png) |
+
+| Settings |
+|:--:|
+| ![Settings](docs/screenshots/settings.png) |
+
+_Screenshots use sample data: 8 notebooks, 32 notes, 20 reminders and 12 schedule items._
 
 ## Features
 
@@ -84,7 +90,7 @@ Or build from the command line:
 
 ## Updating the screenshots
 
-Run the app, then capture each screen into `docs/screenshots/` using the file names in the table above:
+Run the app, then capture each screen into `docs/screenshots/` using the file names used above:
 
 ```sh
 adb exec-out screencap -p > docs/screenshots/today.png
